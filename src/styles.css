@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  color: #4c213d;
+  font-family: "Trebuchet MS", "Arial Rounded MT Bold", "Avenir Next Rounded", sans-serif;
+  background: #ffd9dc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.game-title {
+  -webkit-text-stroke: 4px #78243d;
+  font-family: "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  paint-order: stroke fill;
+  text-shadow: 0 4px 0 rgba(255, 255, 255, 0.8);
+}
+
+.game-subtitle {
+  -webkit-text-stroke: 3px #a82d45;
+  color: #fff8d6;
+  font-family: "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  paint-order: stroke fill;
+  text-shadow: 0 3px 0 rgba(255, 255, 255, 0.4);
+}
+
+.score-label {
+  -webkit-text-stroke: 3px #a32032;
+  font-family: "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  paint-order: stroke fill;
+  text-shadow: 0 3px 0 rgba(92, 0, 0, 0.12);
+}
+
+@media (max-width: 640px) {
+  .game-title,
+  .game-subtitle,
+  .score-label {
+    -webkit-text-stroke-width: 2px;
+  }
+}
